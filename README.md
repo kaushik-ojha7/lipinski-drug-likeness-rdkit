@@ -23,5 +23,6 @@ Using Python and **RDKit**, this project parses SMILES strings for 12 real medic
 ![Screened Molecules Grid](molecules_grid.png)
 
 ## How to Run
-1. Open [`lipinski_drug_likeness_rdkit.ipynb`](lipinski_drug_likeness_rdkit.ipynb) in Google Colab or Jupyter Notebook.
+1. Open [`Drug_Likeness_RDKit_Analyzer.ipynb`](Drug_Likeness_RDKit_Analyzer.ipynb) in Google Colab or Jupyter Notebook.
 2. Install RDKit (`pip install rdkit`) and run all cells.
+
