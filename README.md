@@ -1,7 +1,5 @@
 # In-Silico Drug-Likeness & Lipinski’s Rule of Five Screening Using RDKit
 
-[![Open In Colab](https://google.com)](https://google.com)
-
 **Author:** Kaushik Ojha | Chemistry Major Q20, UM-DAE CEBS  
 
 ## Overview
@@ -25,5 +23,5 @@ Using Python and **RDKit**, this project parses SMILES strings for 12 real medic
 ![Screened Molecules Grid](molecules_grid.png)
 
 ## How to Run
-1. Click the **Open In Colab** badge at the top of this page, or open [`lipinski_drug_likeness_rdkit.ipynb`](lipinski_drug_likeness_rdkit.ipynb) in Jupyter Notebook.
+1. Open [`lipinski_drug_likeness_rdkit.ipynb`](lipinski_drug_likeness_rdkit.ipynb) in Google Colab or Jupyter Notebook.
 2. Install RDKit (`pip install rdkit`) and run all cells.
